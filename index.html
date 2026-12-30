@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Shajeeh, BCA graduate and DevOps learner from Malappuram, Kerala.">
+  <title>Shajeeh | DevOps & Cloud Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:#f2f5f8; --surface:#fff; --ink:#152238; --muted:#5b6b80;
+      --line:#d8e0e9; --accent:#2864e8; --green:#07866b;
+      --display:"Space Grotesk",sans-serif; --body:"DM Sans",sans-serif; --mono:"DM Mono",monospace;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--body)}
+    a{color:var(--accent)}
+    a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+    .wrap{width:min(1050px,calc(100% - 40px));margin:auto}
+    header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:25px 0;flex-wrap:wrap}
+    .brand{font:700 1.25rem var(--display);color:var(--ink);text-decoration:none}
+    nav{display:flex;gap:22px;flex-wrap:wrap}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.94rem}
+    nav a:hover{color:var(--accent)}
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:42px;align-items:center;padding:58px 0 72px}
+    .eyebrow{font:500 .8rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+    h1{font:700 clamp(2.6rem,6vw,4.5rem)/1.05 var(--display);letter-spacing:-.055em;margin:13px 0 20px}
+    .lead{max-width:570px;color:var(--muted);font-size:1.08rem}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
+    .btn{display:inline-block;padding:11px 18px;border:1.5px solid var(--ink);border-radius:7px;text-decoration:none;color:var(--ink);font-weight:600}
+    .btn.primary{background:var(--ink);color:white}
+    .btn:hover{border-color:var(--accent)}
+    .terminal{background:#111c2e;color:#e9f0fb;border-radius:12px;padding:22px;box-shadow:0 18px 45px #15223818;font: .87rem/1.9 var(--mono);overflow:hidden}
+    .terminal-top{display:flex;gap:7px;margin-bottom:19px}
+    .terminal-top i{width:9px;height:9px;border-radius:50%;background:#f06b64}
+    .terminal-top i:nth-child(2){background:#e8b34c}.terminal-top i:nth-child(3){background:#4ebd86}
+    .prompt{color:#83aaff}.good{color:#70d6b0}.comment{color:#8292aa}
+    section{padding:48px 0;border-top:1px solid var(--line)}
+    .section-title{font:700 clamp(1.8rem,3vw,2.3rem) var(--display);margin:0}
+    .section-sub{color:var(--muted);margin:7px 0 27px;max-width:620px}
+    .projects{display:grid;gap:15px}
+    .project{display:grid;grid-template-columns:155px 1fr;gap:25px;padding:23px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+    .meta{font: .78rem/1.7 var(--mono);color:var(--muted)}
+    .meta strong{display:block;color:var(--green);font-weight:500}
+    h3{font:600 1.25rem var(--display);margin:0 0 7px}
+    .project p{margin:0 0 13px;color:var(--muted)}
+    .tags{display:flex;gap:7px;flex-wrap:wrap;padding:0;margin:0;list-style:none}
+    .tags li{font: .73rem var(--mono);padding:4px 9px;border:1px solid var(--line);border-radius:20px;color:var(--muted)}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .skill-card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px}
+    .skill-card h3{font-size:1.05rem}
+    .skill-card ul{padding-left:19px;margin:8px 0 0;color:var(--muted)}
+    .skill-card li{margin:5px 0}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:35px}
+    .about p{margin:0 0 13px;color:var(--muted)}
+    .contact-card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:25px}
+    .contact-links{display:flex;gap:20px;flex-wrap:wrap;margin-top:12px}
+    .contact-links a{font-weight:600}
+    footer{padding:28px 0 40px;color:var(--muted);font-size:.88rem}
+    @media(max-width:760px){.hero,.about{grid-template-columns:1fr}.hero{padding:35px 0 50px}.skills{grid-template-columns:1fr}.project{grid-template-columns:1fr;gap:8px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#home">Shajeeh.dev</a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <div class="hero">
+      <div>
+        <div class="eyebrow">BCA Graduate · DevOps Learner · Kerala, India</div>
+        <h1>Hi, I’m Shajeeh.<br>Building my path in DevOps.</h1>
+        <p class="lead">I’m a BCA graduate from Malappuram, currently studying DevOps at Zoople Technologies. I enjoy learning how applications are built, automated, containerized and deployed.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Explore my work</a>
+          <a class="btn" href="#contact">Contact me</a>
+        </div>
+      </div>
+      <div class="terminal" aria-label="DevOps learning journey">
+        <div class="terminal-top"><i></i><i></i><i></i></div>
+        <div><span class="prompt">$</span> shajeeh --learning-path</div>
+        <div class="comment"># My DevOps journey</div>
+        <div><span class="good">✓</span> Linux fundamentals</div>
+        <div><span class="good">✓</span> Git &amp; GitHub</div>
+        <div><span class="good">✓</span> Docker basics</div>
+        <div><span class="good">✓</span> Jenkins CI/CD</div>
+        <div><span class="prompt">→</span> AWS &amp; cloud deployment</div>
+        <div><span class="prompt">→</span> Kubernetes &amp; Terraform</div>
+        <div class="comment" style="margin-top:14px"># Learn. Build. Automate. Repeat.</div>
+      </div>
+    </div>
+
+    <section id="projects">
+      <h2 class="section-title">Projects &amp; Hands-on Practice</h2>
+      <p class="section-sub">A few areas I have practised during my DevOps learning journey. Add your GitHub repository links when they are ready.</p>
+      <div class="projects">
+        <article class="project">
+          <div class="meta"><strong>CI/CD</strong>Jenkins · GitHub · Docker</div>
+          <div>
+            <h3>Jenkins CI/CD Deployment</h3>
+            <p>Practising an automated build and deployment workflow using Jenkins, GitHub and Docker, with separate build and deployment environments.</p>
+            <ul class="tags"><li>Jenkins</li><li>GitHub</li><li>Docker</li><li>CI/CD</li></ul>
+          </div>
+        </article>
+        <article class="project">
+          <div class="meta"><strong>Cloud &amp; IaC</strong>AWS · Terraform</div>
+          <div>
+            <h3>AWS Infrastructure with Terraform</h3>
+            <p>Learning to define and manage cloud infrastructure as code, including AWS resources such as EC2, security groups and S3.</p>
+            <ul class="tags"><li>AWS</li><li>Terraform</li><li>Infrastructure as Code</li></ul>
+          </div>
+        </article>
+        <article class="project">
+          <div class="meta"><strong>Containers</strong>Docker · Kubernetes</div>
+          <div>
+            <h3>Containerization &amp; Kubernetes Practice</h3>
+            <p>Creating Docker images and practising Kubernetes deployment concepts with Pod, Service and YAML configuration files.</p>
+            <ul class="tags"><li>Dockerfile</li><li>Kubernetes</li><li>Pods</li><li>Services</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">Skills &amp; Technologies</h2>
+      <p class="section-sub">Technologies I’m learning and practising as part of my DevOps training.</p>
+      <div class="skills">
+        <div class="skill-card"><h3>DevOps &amp; Automation</h3><ul><li>Jenkins</li><li>CI/CD pipelines</li><li>Git &amp; GitHub</li><li>Linux commands</li></ul></div>
+        <div class="skill-card"><h3>Cloud &amp; Containers</h3><ul><li>AWS fundamentals</li><li>Docker</li><li>Kubernetes</li><li>Terraform</li></ul></div>
+        <div class="skill-card"><h3>Programming &amp; Web</h3><ul><li>HTML &amp; CSS</li><li>SQL fundamentals</li><li>Programming fundamentals</li><li>YAML</li></ul></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+      <div class="about" style="margin-top:22px">
+        <div>
+          <p>I’m Shajeeh from Malappuram, Kerala. I studied Bachelor of Computer Applications (BCA) and am currently pursuing DevOps training at Zoople Technologies.</p>
+          <p>I like learning through practical tasks and projects. My focus is on understanding how development and operations work together to deliver applications reliably.</p>
+        </div>
+        <div>
+          <p>I’m building my knowledge in Linux, Git, Jenkins, Docker, AWS, Kubernetes and Terraform.</p>
+          <p>My goal is to start my career in DevOps or cloud engineering, keep improving my technical skills and contribute to real-world projects.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Let’s Connect</h2>
+      <p class="section-sub">I’m open to connecting with developers, learners and opportunities in DevOps and cloud engineering.</p>
+      <div class="contact-card">
+        <p><strong>Email:</strong> <a href="mailto:muhammedshajeeh05@gmail.com">muhammedshajeeh05@gmail.com</a></p>
+        <div class="contact-links">
+          <a href="https://github.com/shajeeh-k" target="_blank" rel="noopener">GitHub profile</a>
+          <a href="https://www.linkedin.com/in/shajeeh-k-44b009425" target="_blank" rel="noopener">LinkedIn profile</a>
+        </div>
+        
+      </div>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> Shajeeh. Built with HTML &amp; CSS.</footer>
+</div>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
